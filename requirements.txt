@@ -4,12 +4,14 @@ streamlit
 requests
 python-dotenv
 
+numpy==1.26.4
 chromadb==0.5.23
-sentence-transformers
+sentence-transformers==3.3.1
+transformers==4.46.3
+tokenizers==0.20.3
 
-langchain
+langchain>=1.0,<2.0
 langchain-core
 langchain-groq
-
 groq
 pydantic
